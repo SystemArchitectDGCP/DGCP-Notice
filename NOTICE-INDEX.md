@@ -16,6 +16,7 @@
 
 | Notice | Date | Title | Record |
 | --- | --- | --- | --- |
+| 0017 | 2026-12-08 | Temporary Suspension of Public Activities and Resource Allocation | [Markdown](notice/2026/dgcp_notice_0017_temporary_suspension_of_public_activities_and_resource_allocation.md) |
 | 0016 | 2026-12-05 | Governance Continuity Status (November 2026) | [Markdown](notice/2026/dgcp_notice_0016_governance_continuity_status.md) |
 | 0015 | 2026-11-26 | Proof V4 Transition and DataUnit Prototype Preservation | [Markdown](notice/2026/dgcp_notice_0015_proof_v4_transition_and_dataunit_prototype_preservation.md) |
 
